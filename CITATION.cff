@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "From Quantum Mechanics to Prime Counting: SU(2) Wilson Loops and the Riemann Hypothesis"
+type: report
+authors:
+  - family-names: Cooperman
+    given-names: Roger
+    orcid: "https://orcid.org/0009-0009-5011-2135"
+  - family-names: "Petrunina V.V."
+    given-names: "A.E."
+    orcid: "https://orcid.org/0009-0002-4595-736X"
+date-released: 2026-12-14
+publisher:
+  name: XISOSIS
+repository-code: "[GITHUB PLACEHOLDER]"
+doi: "[DOI PLACEHOLDER]"
+license: MIT
